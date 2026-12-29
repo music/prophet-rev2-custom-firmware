@@ -1,0 +1,28 @@
+# Firmware must never be committed: not the official file, not a build, not anything extracted.
+*.syx
+*.SYX
+*.ldr
+*.lst
+*.bin
+*.hex
+*.mid
+*.zip
+out*/
+work*/
+unpacked*/
+listing.txt
+decompiled.c
+stock_effects.c
+hall_synth.c
+bbd_synth.c
+*.gpr
+*.rep/
+
+# Audio renders, Python and system files
+*.wav
+*.raw
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
