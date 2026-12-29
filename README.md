@@ -1,4 +1,4 @@
-# Prophet Rev2 custom firmware
+# Rev'd Up: A Prophet Rev2 custom firmware
 
 Build modified firmware for the Sequential Prophet Rev2 from your own copy of the official OS 1.2.5, and use the same
 tools and notes to make your own changes.
