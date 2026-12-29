@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1172" font-family="Helvetica, Arial, sans-serif">
+<title>What Shape Mod does to each LFO wave</title>
+<style>text{fill:#1b1817}.s{fill:#5f5856}path{fill:none;stroke-linejoin:round}.z{stroke:#ddd6d3}.o{stroke:#a59c98;stroke-width:1.5}.n{stroke:#c9211e;stroke-width:2.5}</style>
+<rect width="1100" height="1172" fill="#ffffff"/>
+<text x="30.0" y="48.0" font-size="34" font-weight="700">What Shape Mod does to each LFO wave</text>
+<text x="30.0" y="78.0" font-size="17" >Left is fully negative, right is fully positive. The middle column is 0 and is always the stock wave.</text>
+<path class="n" d="M30 106h26"/>
+<text x="64.0" y="112.0" font-size="16" class="s">With Shape Mod</text>
+<path class="o" d="M220 106h26"/>
+<text x="254.0" y="112.0" font-size="16" class="s">Stock wave</text>
+<path class="z" d="M30 142H1070"/>
+<text x="30" y="174" font-size="23" font-weight="700">Triangle<tspan class="s" dx="14" font-size="16" font-weight="400">Rounds toward a sine, or clips toward a trapezoid.</tspan></text>
+<path class="z" d="M30.0 238h198.4"/>
+<path class="o" d="M30.0 280.0L79.6 196.0L129.2 280.0L178.8 196.0L228.4 280.0"/>
+<path class="n" d="M30.0 280.0L30.8 279.9L31.7 279.8L32.5 279.5L33.7 278.8L35.0 277.9L36.2 276.8L37.9 274.9L39.9 272.0L42.4 267.7L45.7 260.9L62.2 218.9L65.5 211.6L68.0 206.8L70.1 203.4L71.7 201.1L73.4 199.2L74.6 198.1L75.9 197.2L77.1 196.5L77.9 196.2L78.8 196.1L79.6 196.0L80.4 196.1L81.3 196.2L82.1 196.5L83.3 197.2L84.6 198.1L85.8 199.2L87.5 201.1L89.5 204.0L92.0 208.3L95.3 215.1L111.8 257.1L115.1 264.4L117.6 269.2L119.7 272.6L121.3 274.9L123.0 276.8L124.2 277.9L125.5 278.8L126.7 279.5L127.5 279.8L128.4 279.9L129.2 280.0L130.0 279.9L130.9 279.8L131.7 279.5L132.9 278.8L134.2 277.9L135.4 276.8L137.1 274.9L139.1 272.0L141.6 267.7L144.9 260.9L161.4 218.9L164.7 211.6L167.2 206.8L169.3 203.4L170.9 201.1L172.6 199.2L173.8 198.1L175.1 197.2L176.3 196.5L177.1 196.2L178.0 196.1L178.8 196.0L179.6 196.1L180.5 196.2L181.3 196.5L182.5 197.2L183.8 198.1L185.0 199.2L186.7 201.1L188.7 204.0L191.2 208.3L194.5 215.1L211.0 257.1L214.3 264.4L216.8 269.2L218.9 272.6L220.5 274.9L222.2 276.8L223.4 277.9L224.7 278.8L225.9 279.5L226.7 279.8L227.6 279.9L228.4 280.0"/>
+<text x="129.2" y="310.0" font-size="16" text-anchor="middle" font-weight="700">−63</text>
+<text x="129.2" y="329.0" font-size="14" text-anchor="middle">sine</text>
+<path class="z" d="M240.4 238h198.4"/>
+<path class="o" d="M240.4 280.0L290.0 196.0L339.6 280.0L389.2 196.0L438.8 280.0"/>
+<path class="n" d="M240.4 280.0L242.9 277.7L245.8 274.3L249.1 269.6L253.2 262.7L275.1 217.2L279.7 209.0L283.0 203.9L285.9 200.2L288.3 197.5L290.0 196.0L292.5 198.3L295.4 201.7L298.7 206.4L302.8 213.3L324.7 258.8L329.3 267.0L332.6 272.1L335.5 275.8L337.9 278.5L339.6 280.0L342.1 277.7L345.0 274.3L348.3 269.6L352.4 262.7L374.3 217.2L378.9 209.0L382.2 203.9L385.1 200.2L387.5 197.5L389.2 196.0L391.7 198.3L394.6 201.7L397.9 206.4L402.0 213.3L423.9 258.8L428.5 267.0L431.8 272.1L434.7 275.8L437.1 278.5L438.8 280.0"/>
+<text x="339.6" y="310.0" font-size="16" text-anchor="middle" font-weight="700">−32</text>
+<text x="339.6" y="329.0" font-size="14" text-anchor="middle">rounder</text>
+<rect x="450.8" y="188" width="198.4" height="152" fill="#f4f0ee"/>
+<path class="z" d="M450.8 238h198.4"/>
+<path class="n" d="M450.8 280.0L500.4 196.0L550.0 280.0L599.6 196.0L649.2 280.0"/>
+<text x="550.0" y="310.0" font-size="16" text-anchor="middle" font-weight="700">0</text>
+<text x="550.0" y="329.0" font-size="14" text-anchor="middle">normal</text>
+<path class="z" d="M661.2 238h198.4"/>
+<path class="o" d="M661.2 280.0L710.8 196.0L760.4 280.0L810.0 196.0L859.6 280.0"/>
+<path class="n" d="M661.2 280.0L676.1 280.0L676.5 278.6L695.5 197.4L695.9 196.0L725.7 196.0L726.1 197.4L745.1 278.6L745.5 280.0L775.3 280.0L775.7 278.6L794.7 197.4L795.1 196.0L824.9 196.0L825.3 197.4L844.3 278.6L844.7 280.0L859.6 280.0"/>
+<text x="760.4" y="310.0" font-size="16" text-anchor="middle" font-weight="700">+32</text>
+<text x="760.4" y="329.0" font-size="14" text-anchor="middle">clipped</text>
+<path class="z" d="M871.6 238h198.4"/>
+<path class="o" d="M871.6 280.0L921.2 196.0L970.8 280.0L1020.4 196.0L1070.0 280.0"/>
+<path class="n" d="M871.6 280.0L890.2 280.0L902.6 196.0L939.8 196.0L952.2 280.0L989.4 280.0L1001.8 196.0L1039.0 196.0L1051.4 280.0L1070.0 280.0"/>
+<text x="970.8" y="310.0" font-size="16" text-anchor="middle" font-weight="700">+63</text>
+<text x="970.8" y="329.0" font-size="14" text-anchor="middle">trapezoid</text>
+<path class="z" d="M30 348H1070"/>
+<text x="30" y="380" font-size="23" font-weight="700">Saw<tspan class="s" dx="14" font-size="16" font-weight="400">The ramp bends into an S-curve, or clips flat at both ends.</tspan></text>
+<path class="z" d="M30.0 444h198.4"/>
+<path class="o" d="M30.0 486.0L128.8 402.4L129.2 402.4L129.2 486.0L228.4 402.0"/>
+<path class="n" d="M30.0 486.0L32.5 485.9L35.4 485.4L38.7 484.4L42.4 482.8L46.9 480.1L52.3 475.9L59.3 469.1L96.5 422.5L104.0 414.7L109.8 409.7L114.3 406.6L118.5 404.4L121.8 403.2L125.1 402.4L128.0 402.0L129.2 402.0L129.2 486.0L131.7 485.9L134.6 485.4L137.9 484.4L141.6 482.8L146.1 480.1L151.5 475.9L158.5 469.1L195.7 422.5L203.2 414.7L209.0 409.7L213.5 406.6L217.7 404.4L221.0 403.2L224.3 402.4L227.2 402.0L228.4 402.0"/>
+<text x="129.2" y="516.0" font-size="16" text-anchor="middle" font-weight="700">−63</text>
+<text x="129.2" y="535.0" font-size="14" text-anchor="middle">S-curve</text>
+<path class="z" d="M240.4 444h198.4"/>
+<path class="o" d="M240.4 486.0L339.2 402.4L339.6 402.4L339.6 486.0L438.8 402.0"/>
+<path class="n" d="M240.4 486.0L247.4 482.5L255.7 477.2L266.9 467.9L311.9 421.2L322.7 412.1L330.9 406.4L337.9 402.7L339.2 402.2L339.6 402.2L339.6 486.0L346.6 482.5L354.9 477.2L366.1 467.9L411.1 421.2L421.9 412.1L430.1 406.4L437.1 402.7L438.8 402.0"/>
+<text x="339.6" y="516.0" font-size="16" text-anchor="middle" font-weight="700">−32</text>
+<text x="339.6" y="535.0" font-size="14" text-anchor="middle">slight curve</text>
+<rect x="450.8" y="394" width="198.4" height="152" fill="#f4f0ee"/>
+<path class="z" d="M450.8 444h198.4"/>
+<path class="n" d="M450.8 486.0L549.6 402.4L550.0 402.4L550.0 486.0L649.2 402.0"/>
+<text x="550.0" y="516.0" font-size="16" text-anchor="middle" font-weight="700">0</text>
+<text x="550.0" y="535.0" font-size="14" text-anchor="middle">normal</text>
+<path class="z" d="M661.2 444h198.4"/>
+<path class="o" d="M661.2 486.0L760.0 402.4L760.4 402.4L760.4 486.0L859.6 402.0"/>
+<path class="n" d="M661.2 486.0L691.0 486.0L691.4 485.5L730.2 402.5L730.6 402.0L760.4 402.0L760.4 486.0L790.2 486.0L790.6 485.5L829.4 402.5L829.8 402.0L859.6 402.0"/>
+<text x="760.4" y="516.0" font-size="16" text-anchor="middle" font-weight="700">+32</text>
+<text x="760.4" y="535.0" font-size="14" text-anchor="middle">clipped</text>
+<path class="z" d="M871.6 444h198.4"/>
+<path class="o" d="M871.6 486.0L970.4 402.4L970.8 402.4L970.8 486.0L1070.0 402.0"/>
+<path class="n" d="M871.6 486.0L908.8 486.0L933.6 402.0L970.8 402.0L970.8 486.0L1008.0 486.0L1032.8 402.0L1070.0 402.0"/>
+<text x="970.8" y="516.0" font-size="16" text-anchor="middle" font-weight="700">+63</text>
+<text x="970.8" y="535.0" font-size="14" text-anchor="middle">steep ramp</text>
+<path class="z" d="M30 554H1070"/>
+<text x="30" y="586" font-size="23" font-weight="700">Reverse saw<tspan class="s" dx="14" font-size="16" font-weight="400">The same as saw, running downward.</tspan></text>
+<path class="z" d="M30.0 650h198.4"/>
+<path class="o" d="M30.0 608.0L128.8 691.6L129.2 691.6L129.2 608.0L228.4 692.0"/>
+<path class="n" d="M30.0 608.0L32.5 608.1L35.4 608.6L38.7 609.6L42.4 611.2L46.9 613.9L52.3 618.1L59.3 624.9L96.5 671.5L104.0 679.3L109.8 684.3L114.3 687.4L118.5 689.6L121.8 690.8L125.1 691.6L128.0 692.0L129.2 692.0L129.2 608.0L131.7 608.1L134.6 608.6L137.9 609.6L141.6 611.2L146.1 613.9L151.5 618.1L158.5 624.9L195.7 671.5L203.2 679.3L209.0 684.3L213.5 687.4L217.7 689.6L221.0 690.8L224.3 691.6L227.2 692.0L228.4 692.0"/>
+<text x="129.2" y="722.0" font-size="16" text-anchor="middle" font-weight="700">−63</text>
+<text x="129.2" y="741.0" font-size="14" text-anchor="middle">S-curve</text>
+<path class="z" d="M240.4 650h198.4"/>
+<path class="o" d="M240.4 608.0L339.2 691.6L339.6 691.6L339.6 608.0L438.8 692.0"/>
+<path class="n" d="M240.4 608.0L247.4 611.5L255.7 616.8L266.9 626.1L311.9 672.8L322.7 681.9L330.9 687.6L337.9 691.3L339.2 691.8L339.6 691.8L339.6 608.0L346.6 611.5L354.9 616.8L366.1 626.1L411.1 672.8L421.9 681.9L430.1 687.6L437.1 691.3L438.8 692.0"/>
+<text x="339.6" y="722.0" font-size="16" text-anchor="middle" font-weight="700">−32</text>
+<text x="339.6" y="741.0" font-size="14" text-anchor="middle">slight curve</text>
+<rect x="450.8" y="600" width="198.4" height="152" fill="#f4f0ee"/>
+<path class="z" d="M450.8 650h198.4"/>
+<path class="n" d="M450.8 608.0L549.6 691.6L550.0 691.6L550.0 608.0L649.2 692.0"/>
+<text x="550.0" y="722.0" font-size="16" text-anchor="middle" font-weight="700">0</text>
+<text x="550.0" y="741.0" font-size="14" text-anchor="middle">normal</text>
+<path class="z" d="M661.2 650h198.4"/>
+<path class="o" d="M661.2 608.0L760.0 691.6L760.4 691.6L760.4 608.0L859.6 692.0"/>
+<path class="n" d="M661.2 608.0L691.0 608.0L691.4 608.5L730.2 691.5L730.6 692.0L760.4 692.0L760.4 608.0L790.2 608.0L790.6 608.5L829.4 691.5L829.8 692.0L859.6 692.0"/>
+<text x="760.4" y="722.0" font-size="16" text-anchor="middle" font-weight="700">+32</text>
+<text x="760.4" y="741.0" font-size="14" text-anchor="middle">clipped</text>
+<path class="z" d="M871.6 650h198.4"/>
+<path class="o" d="M871.6 608.0L970.4 691.6L970.8 691.6L970.8 608.0L1070.0 692.0"/>
+<path class="n" d="M871.6 608.0L908.8 608.0L933.6 692.0L970.8 692.0L970.8 608.0L1008.0 608.0L1032.8 692.0L1070.0 692.0"/>
+<text x="970.8" y="722.0" font-size="16" text-anchor="middle" font-weight="700">+63</text>
+<text x="970.8" y="741.0" font-size="14" text-anchor="middle">steep ramp</text>
+<path class="z" d="M30 760H1070"/>
+<text x="30" y="792" font-size="23" font-weight="700">Square<tspan class="s" dx="14" font-size="16" font-weight="400">The high part of the cycle gets narrower or wider.</tspan></text>
+<path class="z" d="M30.0 856h198.4"/>
+<path class="o" d="M30.0 898.0L79.6 898.0L79.6 814.0L129.2 814.0L129.2 898.0L178.8 898.0L178.8 814.0L228.4 814.0"/>
+<path class="n" d="M30.0 898.0L127.5 898.0L127.5 814.0L129.2 814.0L129.2 898.0L226.7 898.0L226.7 814.0L228.4 814.0"/>
+<text x="129.2" y="928.0" font-size="16" text-anchor="middle" font-weight="700">−63</text>
+<text x="129.2" y="947.0" font-size="14" text-anchor="middle">2% high</text>
+<path class="z" d="M240.4 856h198.4"/>
+<path class="o" d="M240.4 898.0L290.0 898.0L290.0 814.0L339.6 814.0L339.6 898.0L389.2 898.0L389.2 814.0L438.8 814.0"/>
+<path class="n" d="M240.4 898.0L314.4 898.0L314.4 814.0L339.6 814.0L339.6 898.0L413.6 898.0L413.6 814.0L438.8 814.0"/>
+<text x="339.6" y="928.0" font-size="16" text-anchor="middle" font-weight="700">−32</text>
+<text x="339.6" y="947.0" font-size="14" text-anchor="middle">26% high</text>
+<rect x="450.8" y="806" width="198.4" height="152" fill="#f4f0ee"/>
+<path class="z" d="M450.8 856h198.4"/>
+<path class="n" d="M450.8 898.0L500.4 898.0L500.4 814.0L550.0 814.0L550.0 898.0L599.6 898.0L599.6 814.0L649.2 814.0"/>
+<text x="550.0" y="928.0" font-size="16" text-anchor="middle" font-weight="700">0</text>
+<text x="550.0" y="947.0" font-size="14" text-anchor="middle">50% high</text>
+<path class="z" d="M661.2 856h198.4"/>
+<path class="o" d="M661.2 898.0L710.8 898.0L710.8 814.0L760.4 814.0L760.4 898.0L810.0 898.0L810.0 814.0L859.6 814.0"/>
+<path class="n" d="M661.2 898.0L686.8 898.0L686.8 814.0L760.4 814.0L760.4 898.0L786.0 898.0L786.0 814.0L859.6 814.0"/>
+<text x="760.4" y="928.0" font-size="16" text-anchor="middle" font-weight="700">+32</text>
+<text x="760.4" y="947.0" font-size="14" text-anchor="middle">74% high</text>
+<path class="z" d="M871.6 856h198.4"/>
+<path class="o" d="M871.6 898.0L921.2 898.0L921.2 814.0L970.8 814.0L970.8 898.0L1020.4 898.0L1020.4 814.0L1070.0 814.0"/>
+<path class="n" d="M871.6 898.0L873.7 898.0L873.7 814.0L970.8 814.0L970.8 898.0L972.9 898.0L972.9 814.0L1070.0 814.0"/>
+<text x="970.8" y="928.0" font-size="16" text-anchor="middle" font-weight="700">+63</text>
+<text x="970.8" y="947.0" font-size="14" text-anchor="middle">98% high</text>
+<path class="z" d="M30 966H1070"/>
+<text x="30" y="998" font-size="23" font-weight="700">Random<tspan class="s" dx="14" font-size="16" font-weight="400">The same random levels every time. Only the travel between them changes.</tspan></text>
+<path class="z" d="M30.0 1062h198.4"/>
+<path class="o" d="M30.0 1032.6L63.1 1032.6L63.1 1095.6L96.1 1095.6L96.1 1051.5L129.2 1051.5L129.2 1022.1L162.3 1022.1L162.3 1068.3L195.3 1068.3L195.3 1087.2L228.4 1087.2"/>
+<path class="n" d="M30.0 1076.7L30.8 1076.6L31.7 1076.4L32.5 1076.0L33.7 1075.2L35.0 1074.0L36.6 1072.1L38.7 1069.2L42.0 1063.5L51.9 1044.3L54.4 1040.1L56.5 1037.2L58.1 1035.3L59.3 1034.1L60.2 1033.6L61.0 1033.1L61.8 1032.8L62.7 1032.6L63.1 1032.6L63.5 1032.6L63.9 1032.7L64.7 1033.1L65.5 1033.6L66.4 1034.4L67.2 1035.3L68.4 1037.1L70.1 1039.9L72.2 1044.3L75.5 1052.5L84.6 1077.8L87.0 1083.9L89.1 1088.3L90.3 1090.5L91.6 1092.4L92.4 1093.4L93.2 1094.2L94.1 1094.9L94.9 1095.3L95.3 1095.5L95.7 1095.6L96.1 1095.6L97.0 1095.5L97.8 1095.3L98.6 1094.9L99.9 1094.1L101.1 1092.9L102.7 1091.0L104.8 1088.1L108.1 1082.4L118.0 1063.2L120.5 1059.0L122.6 1056.1L124.2 1054.2L125.5 1053.0L126.3 1052.5L127.1 1052.0L128.0 1051.7L128.8 1051.5L130.0 1051.4L130.9 1051.3L132.1 1050.9L133.3 1050.2L135.0 1049.1L137.1 1047.3L140.4 1043.7L151.5 1029.4L154.4 1026.3L156.5 1024.5L158.1 1023.4L159.4 1022.7L160.6 1022.3L161.4 1022.2L162.3 1022.1L163.1 1022.2L163.9 1022.4L164.7 1022.8L165.6 1023.4L166.8 1024.5L168.1 1025.8L169.7 1028.1L172.2 1032.1L184.6 1056.8L187.1 1061.1L188.7 1063.5L190.4 1065.5L191.6 1066.7L192.4 1067.3L193.3 1067.8L194.1 1068.1L194.9 1068.3L196.6 1068.4L198.2 1068.7L200.3 1069.4L202.8 1070.7L207.3 1074.0L218.1 1082.8L221.4 1085.0L223.9 1086.2L225.5 1086.8L227.2 1087.1L228.4 1087.2"/>
+<text x="129.2" y="1134.0" font-size="16" text-anchor="middle" font-weight="700">−63</text>
+<text x="129.2" y="1153.0" font-size="14" text-anchor="middle">curved glide</text>
+<path class="z" d="M240.4 1062h198.4"/>
+<path class="o" d="M240.4 1032.6L273.5 1032.6L273.5 1095.6L306.5 1095.6L306.5 1051.5L339.6 1051.5L339.6 1022.1L372.7 1022.1L372.7 1068.3L405.7 1068.3L405.7 1087.2L438.8 1087.2"/>
+<path class="n" d="M240.4 1076.7L240.8 1076.6L241.2 1076.4L241.6 1076.0L242.1 1075.5L242.5 1074.9L243.3 1073.2L244.1 1071.2L245.4 1067.4L247.8 1058.4L251.1 1045.6L252.4 1041.4L253.2 1038.9L254.0 1036.7L254.9 1034.9L255.3 1034.2L255.7 1033.6L256.1 1033.1L256.5 1032.8L256.9 1032.6L273.5 1032.6L273.9 1032.7L274.3 1033.0L274.7 1033.6L275.1 1034.3L275.5 1035.2L275.9 1036.3L276.8 1039.0L277.6 1042.2L278.8 1047.8L284.6 1079.1L285.9 1084.9L286.7 1088.3L287.5 1091.1L287.9 1092.3L288.3 1093.3L288.8 1094.2L289.2 1094.8L289.6 1095.3L290.0 1095.6L290.4 1095.6L306.5 1095.6L306.9 1095.5L307.4 1095.3L307.8 1094.9L308.2 1094.4L308.6 1093.8L309.4 1092.1L310.3 1090.1L311.5 1086.3L314.0 1077.3L317.3 1064.5L318.5 1060.3L319.3 1057.8L320.2 1055.6L321.0 1053.8L321.4 1053.1L321.8 1052.5L322.2 1052.0L322.7 1051.7L323.1 1051.5L339.6 1051.5L340.0 1051.4L340.4 1051.3L340.8 1051.0L341.3 1050.7L342.1 1049.8L342.9 1048.5L344.1 1046.2L345.8 1042.4L350.8 1029.8L352.0 1027.1L352.8 1025.5L353.7 1024.2L354.5 1023.2L354.9 1022.8L355.3 1022.5L355.7 1022.2L356.1 1022.1L372.7 1022.1L373.1 1022.2L373.5 1022.4L373.9 1022.8L374.3 1023.4L374.7 1024.0L375.6 1025.7L376.4 1027.9L377.6 1031.8L380.1 1041.3L383.4 1054.6L384.7 1059.1L385.5 1061.7L386.3 1064.0L387.1 1065.9L387.5 1066.6L388.0 1067.3L388.4 1067.7L388.8 1068.1L389.2 1068.3L405.7 1068.3L406.1 1068.3L406.6 1068.4L407.0 1068.6L407.8 1069.1L408.6 1069.8L409.9 1071.2L411.5 1073.5L416.9 1082.2L418.5 1084.5L419.4 1085.4L420.2 1086.2L421.0 1086.8L421.4 1087.0L421.9 1087.1L422.3 1087.2L438.8 1087.2"/>
+<text x="339.6" y="1134.0" font-size="16" text-anchor="middle" font-weight="700">−32</text>
+<text x="339.6" y="1153.0" font-size="14" text-anchor="middle">curve, then hold</text>
+<rect x="450.8" y="1012" width="198.4" height="152" fill="#f4f0ee"/>
+<path class="z" d="M450.8 1062h198.4"/>
+<path class="n" d="M450.8 1032.6L483.9 1032.6L483.9 1095.6L516.9 1095.6L516.9 1051.5L550.0 1051.5L550.0 1022.1L583.1 1022.1L583.1 1068.3L616.1 1068.3L616.1 1087.2L649.2 1087.2"/>
+<text x="550.0" y="1134.0" font-size="16" text-anchor="middle" font-weight="700">0</text>
+<text x="550.0" y="1153.0" font-size="14" text-anchor="middle">hard steps</text>
+<path class="z" d="M661.2 1062h198.4"/>
+<path class="o" d="M661.2 1032.6L694.3 1032.6L694.3 1095.6L727.3 1095.6L727.3 1051.5L760.4 1051.5L760.4 1022.1L793.5 1022.1L793.5 1068.3L826.5 1068.3L826.5 1087.2L859.6 1087.2"/>
+<path class="n" d="M661.2 1076.7L677.7 1033.3L678.1 1032.6L694.3 1032.6L710.8 1094.6L711.2 1095.6L727.3 1095.6L743.9 1052.2L744.3 1051.5L760.4 1051.5L776.9 1022.6L777.3 1022.1L793.5 1022.1L810.0 1067.6L810.4 1068.3L826.5 1068.3L843.1 1086.9L843.5 1087.2L859.6 1087.2"/>
+<text x="760.4" y="1134.0" font-size="16" text-anchor="middle" font-weight="700">+32</text>
+<text x="760.4" y="1153.0" font-size="14" text-anchor="middle">line, then hold</text>
+<path class="z" d="M871.6 1062h198.4"/>
+<path class="o" d="M871.6 1032.6L904.7 1032.6L904.7 1095.6L937.7 1095.6L937.7 1051.5L970.8 1051.5L970.8 1022.1L1003.9 1022.1L1003.9 1068.3L1036.9 1068.3L1036.9 1087.2L1070.0 1087.2"/>
+<path class="n" d="M871.6 1076.7L904.7 1032.6L937.7 1095.6L970.8 1051.5L1003.9 1022.1L1036.9 1068.3L1070.0 1087.2"/>
+<text x="970.8" y="1134.0" font-size="16" text-anchor="middle" font-weight="700">+63</text>
+<text x="970.8" y="1153.0" font-size="14" text-anchor="middle">straight glide</text>
+</svg>
