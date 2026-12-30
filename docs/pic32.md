@@ -36,12 +36,15 @@ Id 210 looks free, but loading a program does not send it to the SHARC.
 | `0x9d0caf48(id)` | Read a global setting. 2 = MIDI channel, 21 = Multi Mode |
 | `0x9d0cc714(...)` | All value changes from menus and knobs |
 | `0x9d0caeb0()` | Apply the limits after loading |
+| `0x9d0a7a20(menu state, bank, program, force)` | Load a program |
+| `0x9d0a6bfc(menu state, bank, program, from layer, to layer, force)` | Load one layer |
+| `0x9d0a4ad4(menu state, ?, ?, layer)` | View layer A, B or (2) both |
 
 ## Panel and screen
 
 | Address | Contents |
 |---|---|
-| `0x80014340` | Menu state. `+0x0e` COMPARE lit, `+0x2c` Misc Params position, `+0x36` layer |
+| `0x80014340` | Menu state. `+0x0e` COMPARE lit, `+0x2c` Misc Params position, `+0x36` layer (2 = both), `+0x38` bank, `+0x3a` program |
 | `0x9d0abcc4` | Event handler of the normal screen. Event 4 = button, 11 = MIDI |
 | `0x9d0abdb0` | Its button table, 35 entries. COMPARE is 31, MISC PARAMS is 32 |
 | `0x9d0a0850`, `0x9d0a0908` | The same while MISC PARAMS is held |
@@ -79,3 +82,9 @@ sends a whole program, longer after effect parameters.
 
 Reading back is possible for registers 0 to 7 only. **Reading 8 or above hangs the synth** until you switch it off.
 Voice numbers are physical: convert them with `0x9d0e4108`.
+
+## Memory for new variables
+
+Start-up clears or fills every variable listed in the table at `0x9d0dea9c` (address, length, 0 = clear or 1 = copy). The
+last one ends at `0x80014d84`, and the stack comes down from `0x80080000`. To add variables, reserve them in
+`rev2fw/layout.py` and lengthen that last entry, as `rev2fw/program_number.py` does.

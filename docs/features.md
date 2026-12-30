@@ -68,3 +68,13 @@ In Multi Mode, layer B listens one channel above the global channel. Official 1.
 | 16 | 2 | 1 |
 
 Fixed for both USB and DIN.
+
+## Program number in Multi Mode
+
+With Multi Mode on, a MIDI program change loads one layer. Official firmware shows the new name but keeps the old number at
+the top of the screen. Now each layer remembers its own number, and the screen shows the one of the layer you are viewing:
+press EDIT LAYER B to see layer B's.
+
+* The Write page and stepping through programs start from the number on the screen, so they now start from the right one.
+* If you view both layers at once, you see layer A's number.
+* With Multi Mode off, the screen works as before.

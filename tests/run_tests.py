@@ -33,23 +33,25 @@ def run(name, *args):
 
 def main():
 	"""
-	Build the comparison file, then run every test even after a failure.
+	Build the comparison files, then run every test even after a failure.
 
-	The comparison file is the same source without Patch Recall, which test_recall.py needs.
+	They are the same source without one feature, for the tests of that feature.
 	"""
 	if len(sys.argv) < 2:
 		sys.exit(__doc__)
 	official = sys.argv[1]
 	built = os.path.join(sys.argv[2] if len(sys.argv) > 2 else "out", "rev2_custom.syx")
 	with tempfile.TemporaryDirectory() as folder:
-		subprocess.run([sys.executable, "-B", os.path.join(ROOT, "build.py"), official, "--without", "recall", "-o", folder],
-			check=True, stdout=subprocess.DEVNULL)
+		for name in ("recall", "number"):
+			subprocess.run([sys.executable, "-B", os.path.join(ROOT, "build.py"), official, "--without", name,
+				"-o", os.path.join(folder, name)], check=True, stdout=subprocess.DEVNULL)
 		results = [
 			run("test_format.py", official),
 			run("test_boot.py", built, official),
 			run("test_params.py", built, official),
 			run("test_din_channel.py", built),
-			run("test_recall.py", built, os.path.join(folder, "rev2_custom.syx")),
+			run("test_recall.py", built, os.path.join(folder, "recall", "rev2_custom.syx")),
+			run("test_program_number.py", built, os.path.join(folder, "number", "rev2_custom.syx")),
 		]
 	sys.exit(0 if all(results) else 1)
 

@@ -6,17 +6,19 @@ Always included: the Multi Mode channel fix and LFO Shape Mod. The others are op
 
 import hashlib
 
-from . import bbd_delay, channel_fix, hall_reverb, layout, lfo_shape, mips, osc_slop, patch_recall, sharc_program, syx
+from . import bbd_delay, channel_fix, hall_reverb, layout, lfo_shape, mips, osc_slop, patch_recall, program_number, sharc_program, syx
 
 OPTIONAL = {
 	"slop": "Osc Slop also moves the filter and envelopes",
 	"hall": "hall reverb instead of the stock Reverb",
 	"bbd": "warm BBD delay instead of the stock one",
 	"recall": "Patch Recall (MISC PARAMS + COMPARE, or CC 80)",
+	"number": "program number follows MIDI program changes in Multi Mode",
 }
 
 # SHA-256 of the update files that have run on a real synth, by optional features.
 TESTED = {
+	("bbd", "hall", "number", "recall", "slop"): "e7094638757f2856570dceaec558828089d6e857ac9bfb9668c0925bd835cae3",
 	("bbd", "hall", "recall", "slop"): "9f66ebeb3c409b6a0c090ce2c29f927ecdbc3da658829ea9be2853bffc0b2550",
 	("bbd", "hall", "slop"): "999d61177dfbca5219b8ee958c91a8ede78e0736cd0695b0b2a6d49d4ffd2a28",
 	("hall", "slop"): "e9be1274e61d5853782eae124fc6e44dfcbf90cbac0827731367fda3bdfedebb",
@@ -25,6 +27,7 @@ TESTED = {
 
 # The same builds, independent of how zlib packed the SHARC program: see Build.contents.
 TESTED_CONTENTS = {
+	("bbd", "hall", "number", "recall", "slop"): "81be7bc40b4e5893694b408a87e1ce087ed3189705d59b9bd98c460e6d439c81",
 	("bbd", "hall", "recall", "slop"): "347abadf2ddcacf76f9953f8a9919872448a89c13b13b104c6487d679f9890cb",
 	("bbd", "hall", "slop"): "2313c7ee40e9e62fa4d4ce6639bf04e087c86390575a9ec4bdb525d3d0136440",
 	("hall", "slop"): "e2c5f9b14bcd1f1cc07ec30a880f5f5d37740ffe8dc71703e3e61d12f4009cfb",
@@ -64,6 +67,8 @@ class Build:
 		lfo_shape.apply_pic32(image)
 		if "recall" in features:
 			patch_recall.apply(image)
+		if "number" in features:
+			program_number.apply(image)
 		self.image = bytes(image.bytes)
 		self.file = syx.encode(self.image)
 		self.sha256 = hashlib.sha256(self.file).hexdigest()

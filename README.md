@@ -20,6 +20,7 @@ your computer. Unofficial project, not affiliated with or supported by Sequentia
 | Warm BBD delay | Replaces the stock BBD Delay |
 | Patch Recall | MISC PARAMS + COMPARE (or MIDI CC 80) returns to the saved program without cutting notes |
 | Multi Mode fix | Layer B now listens on the right MIDI channel when the global channel is 15 or 16 |
+| Program number fix | In Multi Mode, the Program number and bank at the top of the screen now follows MIDI program changes, per layer |
 
 How to use each one: [docs/features.md](docs/features.md). Some existing programs will sound different: those that use
 Osc Slop, Reverb or BBD Delay.
@@ -46,13 +47,11 @@ You need Python 3.9 or later and nothing else.
 3. The result is `out/rev2_custom.syx`. The script says whether that exact file has been tested on a real synth.
 4. Follow [docs/flashing.md](docs/flashing.md).
 
-To leave something out, use `--without` with any of `slop`, `hall`, `bbd` and `recall`:
+To leave something out, use `--without` with any of `slop`, `hall`, `bbd`, `recall` and `number`:
 
 ```
 python3 build.py path/to/Rev2_Main_1.2.5.0.0.syx --without hall bbd
 ```
-
-Only these sets of optional features have run on a synth: all four; `slop hall bbd`; `slop hall`; and `slop`.
 
 ## Change it
 
